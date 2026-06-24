@@ -1,0 +1,9 @@
+{
+  "name": "CyberSuraksha",
+  "description": "An AI-powered cyber safety application designed to help citizens identify online scams, phishing links, and fraudulent messages instantly using advanced NLP.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
