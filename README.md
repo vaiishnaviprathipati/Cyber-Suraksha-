@@ -1,20 +1,43 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Cyber Suraksha 🔐
 
-# Run and deploy your AI Studio app
+## Overview
+Cyber Suraksha is a cybersecurity awareness platform designed to educate users about online threats, cyber attacks, and safe internet practices. The project helps users understand common security risks and improve their digital safety.
 
-This contains everything you need to run your app locally.
+## Features
+- Cybersecurity Awareness
+- Phishing Attack Prevention
+- Malware and Threat Information
+- Online Safety Guidelines
+- User-Friendly Interface
 
-View your app in AI Studio: https://ai.studio/apps/94a19ec3-ebc6-4940-ba0c-0e2653b15a39
+## Technologies Used
+- TypeScript
+- React
+- Vite
+- Gemini AI
+- HTML
+- CSS
 
-## Run Locally
+## Benefits
+- Increases cybersecurity awareness
+- Helps users identify online threats
+- Promotes safe internet practices
+- Educates users about digital security
 
-**Prerequisites:**  Node.js
+## Project Structure
+- Frontend Interface
+- AI-Powered Assistance
+- Security Awareness Modules
+- Educational Resources
 
+## Future Enhancements
+- Real-Time Threat Detection
+- Security Alerts and Notifications
+- Interactive Learning Modules
+- Mobile Application Support
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Author
+**Vaishnavi Prathipati**
+
+## License
+This project is intended for educational and awareness purposes.
